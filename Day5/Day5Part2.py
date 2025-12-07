@@ -1,8 +1,3 @@
-def create_combined_range(range1, range2):
-    combined_range = (range1[0], range2[1])
-    return combined_range
-
-
 def recursive_range_combination(ranges_sorted):
     keep_checking_for_overlaps = False
     result =[(a,b) for a,b in zip(ranges_sorted,ranges_sorted[1:])]
@@ -63,7 +58,3 @@ for item in all_overlaps_removed:
     total_items += (item[1] - item[0] + 1)
 
 print(total_items)
-
-# 314103091388626 is too low
-# 363020230375199 is too high
-# 338189277144473
